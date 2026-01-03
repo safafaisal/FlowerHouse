@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "801378307450",
+    "project_id": "flowerhouse-b3dc4",
+    "storage_bucket": "flowerhouse-b3dc4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801378307450:android:0b08709194edc0b3bedac3",
+        "android_client_info": {
+          "package_name": "com.example.flowerhouse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "801378307450-cdd79mtjbg220pi778a3ovq4b49jgabj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flowerhouse",
+            "certificate_hash": "0ac351a1c741fd3216f1ddf758f48c2abbb8d5ce"
+          }
+        },
+        {
+          "client_id": "801378307450-m20o6j9assfkc3qnfu0jqmfprfehkbva.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKZAlQwthXCvDaZhJe3cw_lgbadSuykkQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "801378307450-m20o6j9assfkc3qnfu0jqmfprfehkbva.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

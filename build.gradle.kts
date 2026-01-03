@@ -1,0 +1,16 @@
+// Top-level build file
+plugins {
+    // Do NOT apply android application plugin here
+}
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.9.1")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.0")
+        classpath("com.google.gms:google-services:4.4.0") // Firebase plugin
+    }
+}
